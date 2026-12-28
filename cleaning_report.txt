@@ -1,0 +1,50 @@
+read xlsx and saved raw csv: Online Retail.xlsx
+raw shape: (541909, 8)
+date range: 2010-12-01 08:26:00 -> 2011-12-09 12:50:00
+missing CustomerID: 135080
+missing Description: 1454
+duplicate rows removed: 5268
+
+=== row counts after dedup ===
+total: 536641
+valid_sales: 524878
+cancel_returns: 9251
+excluded_adjustments: 2512
+classification row sum: 536641
+
+=== amount (GBP) ===
+raw_total_amount: 9726006.95
+valid_gmv: 10642110.80
+cancel_return_amount: -893979.73
+net_sales_gmv_plus_cancel_returns: 9748131.07
+excluded_adjustment_amount: -22124.12
+classification amount sum: 9726006.95
+amount diff vs raw: -0.000000
+
+=== valid sales coverage ===
+orders: 19960
+customers_non_null: 4338
+countries: 38
+uk_rows: 479985
+
+=== excluded reason counts ===
+negative_qty_non_cancel: 1336
+zero_qty: 0
+non_positive_unit_price: 2512
+
+top descriptions in negative-qty adjustments:
+  nan: 862
+  check: 120
+  damages: 45
+  damaged: 42
+  ?: 41
+top descriptions in non-positive-price records:
+  nan: 1454
+  check: 159
+  ?: 47
+  damages: 45
+  damaged: 43
+
+note: missing CustomerID rows remain in clean_sales for overall sales analysis; filter them only for repurchase/RFM.
+note: 2011-12 covers only Dec 1-9 and is incomplete for monthly comparison.
+note: large wholesale quantities are kept; do not remove extreme values without checking invoices.

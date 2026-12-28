@@ -1,0 +1,53 @@
+=== sales row and amount check ===
+rows | amount
+524878 | 10642110.8
+
+=== monthly sales (2011-12 incomplete) ===
+month | orders | customers | items | gmv
+2010-12 | 1559 | 885 | 358019 | 821452.73
+2011-01 | 1086 | 741 | 387099 | 689811.61
+2011-02 | 1100 | 758 | 282934 | 522545.56
+2011-03 | 1454 | 974 | 376599 | 716215.26
+2011-04 | 1246 | 856 | 307953 | 536968.49
+2011-05 | 1681 | 1056 | 395001 | 769296.61
+2011-06 | 1533 | 991 | 388511 | 760547.01
+2011-07 | 1475 | 949 | 399693 | 718076.12
+2011-08 | 1361 | 935 | 421020 | 757841.38
+2011-09 | 1837 | 1266 | 569573 | 1056435.19
+2011-10 | 2040 | 1364 | 621029 | 1151263.73
+2011-11 | 2769 | 1664 | 751377 | 1503866.78
+2011-12 | 819 | 615 | 313612 | 637790.33
+
+=== return overview ===
+return_orders | return_amount | amount_return_rate_pct
+3836 | -893979.73 | 8.4
+
+=== order value overview ===
+orders | customers | gmv | avg_order_value
+19960 | 4338 | 10642110.8 | 533.17
+
+=== top 10 countries by gmv ===
+Country | orders | gmv
+United Kingdom | 18019 | 9001744.09
+Netherlands | 94 | 285446.34
+EIRE | 288 | 283140.52
+Germany | 457 | 228678.4
+France | 392 | 209625.37
+Australia | 57 | 138453.81
+Spain | 90 | 61558.56
+Switzerland | 54 | 57067.6
+Belgium | 98 | 41196.34
+Sweden | 36 | 38367.83
+
+=== top 10 products by gmv ===
+StockCode | description | quantity | gmv
+DOT | DOTCOM POSTAGE | 706 | 206248.77
+22423 | REGENCY CAKESTAND 3 TIER | 13851 | 174156.54
+23843 | PAPER CRAFT , LITTLE BIRDIE | 80995 | 168469.6
+85123A | WHITE HANGING HEART T-LIGHT HOLDER | 37641 | 104462.75
+47566 | PARTY BUNTING | 18283 | 99445.23
+85099B | JUMBO BAG RED RETROSPOT | 48371 | 94159.81
+23166 | MEDIUM CERAMIC TOP STORAGE JAR | 78033 | 81700.92
+POST | POSTAGE | 3150 | 78101.88
+M | Manual | 6984 | 77750.27
+23084 | RABBIT NIGHT LIGHT | 30739 | 66870.03
